@@ -9,3 +9,5 @@ Link to unity download,
 Github desktop,
 branch management,
 
+https://www.atlassian.com/continuous-delivery/continuous-integration/trunk-based-development
+
