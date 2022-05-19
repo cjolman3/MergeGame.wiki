@@ -1,4 +1,5 @@
 # Welcome to the VoltronTest Wiki!
+![](https://i.pinimg.com/originals/76/38/be/7638be98e43fb506380e0de76647ab81.png)
 
 ## Tutorials & General How To's
 
