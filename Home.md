@@ -6,8 +6,8 @@
 ### To Do List
 - [ ] Need to add tutorials and general how-tos
 - [ ] Unity docs for scripts
-- [ ] Link to unity download
-- [ ] Github desktop
+- [x] Link to unity download
+- [x] Github desktop
 - [ ] branch management
 
 ### Relevant Information
