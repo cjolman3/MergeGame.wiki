@@ -1,5 +1,8 @@
 # Software & Resources
 
+##Voltron Project Schedule
+[Project Schedule](https://splootplatoon.atlassian.net/)
+
 ## GitHub Desktop
 [GitHub Desktop Download](https://desktop.github.com/)
 
