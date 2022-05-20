@@ -16,7 +16,7 @@
 [Unity Download](https://unity.com/)
 
 ## Unity Asset Store
-[Browse all prefab assets for purchase here](https://assetstore.unity.com/)
+[Browse Purchasable Unity Prefab Assets](https://assetstore.unity.com/)
 
 ## Gimp
 [Gimp Download](https://www.gimp.org/)
