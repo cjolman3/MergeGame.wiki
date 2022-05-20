@@ -1,8 +1,5 @@
 # Software & Resources
 
-## GitHub
-[Create Your GitHub Account](https://github.com/)
-
 ## GitHub Desktop
 [GitHub Desktop Download](https://desktop.github.com/)
 
