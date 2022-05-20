@@ -1,5 +1,5 @@
 # Welcome to the VoltronTest Wiki!
-![](https://i.pinimg.com/originals/76/38/be/7638be98e43fb506380e0de76647ab81.png)
+![Voltron_Chibi](https://user-images.githubusercontent.com/35881138/169587095-2e6f8204-b1a4-4c9b-a41a-17677000562b.png)
 
 ## Tutorials & General How To's
 
