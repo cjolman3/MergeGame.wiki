@@ -1,4 +1,4 @@
-# Welcome to the VoltronTest Wiki!
+# Welcome to the MERGE Wiki!
 
 ![Merge Title V2](https://user-images.githubusercontent.com/35881138/169636598-721a59d0-b85b-4a25-a269-998c2b3c7036.png)
 
