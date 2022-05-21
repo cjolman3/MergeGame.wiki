@@ -1,5 +1,6 @@
 # Welcome to the VoltronTest Wiki!
-![Voltron_Chibi](https://user-images.githubusercontent.com/35881138/169587095-2e6f8204-b1a4-4c9b-a41a-17677000562b.png)
+
+![Merge Title V2](https://user-images.githubusercontent.com/35881138/169636598-721a59d0-b85b-4a25-a269-998c2b3c7036.png)
 
 ## Tutorials & General How To's
 
